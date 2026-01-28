@@ -1,0 +1,176 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+body{
+    background-color: #1a1a1a;
+    color: white;
+    height: 100vh;
+}
+header{
+    text-align: center;
+    height: 10%;
+    font-size: 40px;
+}
+main{
+    height: 80%;
+}
+#saldo{
+    color: lightgreen;
+    padding-left: 20px;
+    height: 5%;
+    font-weight: bolder;
+    font-size: 25px;
+}
+#cochcesz{
+    height: 5%;
+    text-align: center;
+    font-size: 40px;
+}
+#historia{
+    padding-left: 20px;
+    width: 10%;
+    float: left;
+    height: 90%;
+    font-size: 38px;
+}
+#operacje{
+    margin-left: auto;
+    margin-right: auto;
+    width: 80%;
+    height: 90%;
+    font-size: 40px;
+    float: left;
+}
+#jan{
+    clear: both;
+    width: 0;
+    height: 0;
+}
+#wyplac{
+    width: calc(20% - 6px);
+    height: calc(10% - 6px);
+    background-color: #1a1a1a;
+    color: white;
+    font-size: 40px;
+    border-radius: 15px;
+    font-weight: 550;
+    border: 3px solid white;
+    cursor: pointer;
+    margin-left: 30%;
+    margin-top: 10%;
+}
+#wplac{
+    width: calc(20% - 6px);
+    height: calc(10% - 6px);
+    background-color: #1a1a1a;
+    color: white;
+    font-size: 40px;
+    border-radius: 15px;
+    font-weight: 550;
+    border: 3px solid white;
+    cursor: pointer;
+    margin-right: 30%;
+    margin-top: 10%;
+}
+#ilewyplacic{
+    color: white;
+    background-color: #1a1a1a;
+    border: 3px solid white;
+    border-radius: 15px;
+    width: calc(13% - 20px);
+    height: calc(12% - 20px);
+    padding: 10px;
+    margin-left: auto;
+    margin-right: auto;
+    display: block;
+    margin-top: 10px;
+    font-size: 20px;
+    outline: none;
+}
+#text_wyplata{
+    text-align: center;
+    margin-top: 10%;
+}
+#wyplata_2{
+    margin-right: auto;
+    margin-left: auto;
+    cursor: pointer;
+    display: block;
+    margin-top: 20px;
+    border: 3px solid white;
+    border-radius: 15px;
+    background-color: #1a1a1a;
+    color: white;
+    width: calc(10% - 6px);
+    height: calc(8% - 6px);
+    font-size: 20px;
+    font-weight: 550;
+}
+#wyplata_2:hover{
+    background-color: #333333;
+    color: white;
+    border: 3px solid white;
+}
+#wplata_2{
+    margin-right: auto;
+    margin-left: auto;
+    cursor: pointer;
+    display: block;
+    margin-top: 20px;
+    border: 3px solid white;
+    border-radius: 15px;
+    background-color: #1a1a1a;
+    color: white;
+    width: calc(10% - 6px);
+    height: calc(8% - 6px);
+    font-size: 20px;
+    font-weight: 550;
+}
+#wplata_2:hover{
+    background-color: #333333;
+    color: white;
+    border: 3px solid white;
+}
+#wyplac:hover{
+    background-color: #333333;
+    color: white;
+    border: 3px solid white;
+}
+#wplac:hover{
+    background-color: #333333;
+    color: white;
+    border: 3px solid white;
+}
+#waiting{
+    font-size: 80px;
+    text-align: center;
+    margin-top: 10%;
+    font-weight: 550;
+}
+#wykonana{
+    font-size: 80px;
+    text-align: center;
+    margin-top: 10%;
+    font-weight: 550;
+}
+#powrot{
+    margin-right: auto;
+    margin-left: auto;
+    cursor: pointer;
+    display: block;
+    margin-top: 20px;
+    border: 3px solid white;
+    border-radius: 15px;
+    background-color: white;
+    color: #1a1a1a;
+    width: calc(20% - 6px);
+    height: calc(8% - 6px);
+    font-size: 20px;
+    font-weight: 550;
+}
+#powrot:hover{
+    background-color: #AAAAAA;
+    color: #333333;
+    border: 3px solid #AAAAAA;
+}
